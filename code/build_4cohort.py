@@ -11,7 +11,7 @@ import numpy as np, pandas as pd
 from scipy import stats
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from draft_lists import DRAFTS
-from composite_2019_2020 import RECRUITS_2019, RECRUITS_2020, ALIASES
+from composite_2019_2020 import RECRUITS_2019, RECRUITS_2020, ALIASES, NOT_THE_DRAFTED_PLAYER
 
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data") + os.sep
 WINDOW = 4
@@ -43,7 +43,7 @@ for y, picks in DRAFTS.items():
 
 rows = []
 for _, p in rec.iterrows():
-    hits = didx.get(p.key, [])
+    hits = [] if (p.key, p.recruit_class_year) in NOT_THE_DRAFTED_PLAYER else didx.get(p.key, [])
     elig = sorted([(y, pk) for y, pk in hits if 0 <= y - p.recruit_class_year <= WINDOW])
     if elig:
         y, pk = elig[0]
@@ -60,6 +60,12 @@ print("=" * 100)
 print("ALIAS SAFEGUARD: near-miss scan (undrafted recruits vs unmatched picks in their window)")
 print("=" * 100)
 matched_keys = set(m[m.drafted].key)
+# Pairs reviewed and confirmed to be different people (Nov 8, 2026):
+#   Jordan Brown (2018, Nevada) vs Jordan Bone (Tennessee, 2019 #57)
+#   Jaylen Hoard (2018, Wake Forest) vs Jaylen Hands (UCLA, 2019 #56)
+#   Jaylin Williams (2019, Auburn) vs Jalen Williams (Santa Clara, 2022 #12)  (Nov 12, 2026)
+CONFIRMED_DIFFERENT = {("jordan brown", "jordan bone"), ("jaylen hoard", "jaylen hands"),
+                       ("jaylin williams", "jalen williams")}
 flags = []
 for cls in sorted(m.recruit_class_year.unique()):
     und = m[(m.recruit_class_year == cls) & (~m.drafted)]
@@ -71,7 +77,7 @@ for cls in sorted(m.recruit_class_year.unique()):
                 pool.append((k, pk_name, y))
     for _, r in und.iterrows():
         close = difflib.get_close_matches(r.key, [p[0] for p in pool], n=1, cutoff=0.82)
-        if close:
+        if close and (r.key, close[0]) not in CONFIRMED_DIFFERENT:
             hit = next(p for p in pool if p[0] == close[0])
             flags.append((r.player_name, int(cls), int(r.composite_rank_national), hit[1], hit[2]))
 if flags:

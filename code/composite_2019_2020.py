@@ -26,7 +26,19 @@ ALIASES = {
     "kenyon martin": "kj martin",
     "josh primo": "joshua primo",
     "osasere ighodaro": "oso ighodaro",
+    # Nov 12, 2026: Jeenathan Williams (2018 #124, Buffalo) is listed as Nate Williams.
+    # He played 5 games for Portland in April 2023. The hand-verified file had him as N.
+    "jeenathan williams": "nate williams",
 }
+
+# Same-name collisions confirmed as different people (Nov 12, 2026). A recruit listed
+# here must not inherit the other player's draft pick or NBA appearance.
+#   Jaylin Williams (2019 #119) is the Auburn forward, undrafted 2024, no NBA games.
+#     The Arkansas/OKC Jaylin Williams is the 2020 #88 recruit.
+#   Malachi Smith (2021 #146) is the Dayton/UConn guard. The B-Ref Malachi Smith
+#     (Wright State, Chattanooga, Gonzaga) is an older player.
+NOT_THE_DRAFTED_PLAYER = {("jaylin williams", 2019)}
+NOT_THE_NBA_PLAYER = {("jaylin williams", 2019), ("malachi smith", 2021)}
 
 if __name__ == "__main__":
     for yr, rows in [(2019, RECRUITS_2019), (2020, RECRUITS_2020)]:

@@ -1,0 +1,601 @@
+player_name,recruit_class_year,composite_rank_national,composite_score,nil_era,key,drafted,draft_year,draft_pick_overall,draft_round,years_since_hs_class,nba_first_season,bref_name,bref_colleges,k_debut,played
+RJ Barrett,2018,1,1.0,pre_nil,rj barrett,True,2019.0,3.0,1.0,1.0,2020.0,RJ Barrett,Duke,2.0,True
+Cam Reddish,2018,2,0.9992,pre_nil,cam reddish,True,2019.0,10.0,1.0,1.0,2020.0,Cam Reddish,Duke,2.0,True
+Nassir Little,2018,3,0.9992,pre_nil,nassir little,True,2019.0,25.0,1.0,1.0,2020.0,Nassir Little,UNC,2.0,True
+Bol Bol,2018,4,0.9989,pre_nil,bol bol,True,2019.0,44.0,2.0,1.0,2020.0,Bol Bol,Oregon,2.0,True
+Zion Williamson,2018,5,0.9985,pre_nil,zion williamson,True,2019.0,1.0,1.0,1.0,2020.0,Zion Williamson,Duke,2.0,True
+Charles Bassey,2018,6,0.9984,pre_nil,charles bassey,True,2021.0,53.0,2.0,3.0,2022.0,Charles Bassey,Western Kentucky,4.0,True
+Romeo Langford,2018,7,0.9983,pre_nil,romeo langford,True,2019.0,14.0,1.0,1.0,2020.0,Romeo Langford,Indiana,2.0,True
+Anfernee Simons,2018,8,0.9968,pre_nil,anfernee simons,True,2018.0,24.0,1.0,0.0,2019.0,Anfernee Simons,,1.0,True
+EJ Montgomery,2018,9,0.9967,pre_nil,ej montgomery,False,,,,,,,,,False
+Quentin Grimes,2018,10,0.9967,pre_nil,quentin grimes,True,2021.0,25.0,1.0,3.0,2022.0,Quentin Grimes,"Kansas, Houston",4.0,True
+Simisola Shittu,2018,11,0.9964,pre_nil,simisola shittu,False,,,,,,,,,False
+Ashton Hagans,2018,12,0.9958,pre_nil,ashton hagans,False,,,,,2021.0,Ashton Hagans,Kentucky,3.0,True
+Keldon Johnson,2018,13,0.9954,pre_nil,keldon johnson,True,2019.0,29.0,1.0,1.0,2020.0,Keldon Johnson,Kentucky,2.0,True
+Darius Garland,2018,14,0.9951,pre_nil,darius garland,True,2019.0,5.0,1.0,1.0,2020.0,Darius Garland,Vanderbilt,2.0,True
+Tre Jones,2018,15,0.995,pre_nil,tre jones,True,2020.0,41.0,2.0,2.0,2021.0,Tre Jones,Duke,3.0,True
+Jalen Smith,2018,16,0.9943,pre_nil,jalen smith,True,2020.0,10.0,1.0,2.0,2021.0,Jalen Smith,Maryland,3.0,True
+Darius Bazley,2018,17,0.9937,pre_nil,darius bazley,True,2019.0,23.0,1.0,1.0,2020.0,Darius Bazley,,2.0,True
+Naz Reid,2018,18,0.9936,pre_nil,naz reid,False,,,,,2020.0,Naz Reid,LSU,2.0,True
+Jordan Brown,2018,19,0.9933,pre_nil,jordan brown,False,,,,,,,,,False
+Louis King,2018,20,0.9929,pre_nil,louis king,False,,,,,2020.0,Louis King,Oregon,2.0,True
+Devon Dotson,2018,21,0.9927,pre_nil,devon dotson,False,,,,,2021.0,Devon Dotson,Kansas,3.0,True
+Immanuel Quickley,2018,22,0.9926,pre_nil,immanuel quickley,True,2020.0,25.0,1.0,2.0,2021.0,Immanuel Quickley,Kentucky,3.0,True
+Andrew Nembhard,2018,23,0.9925,pre_nil,andrew nembhard,True,2022.0,31.0,2.0,4.0,2023.0,Andrew Nembhard,"Florida, Gonzaga",5.0,True
+Jaylen Hoard,2018,24,0.9925,pre_nil,jaylen hoard,False,,,,,2020.0,Jaylen Hoard,Wake Forest,2.0,True
+Coby White,2018,25,0.9913,pre_nil,coby white,True,2019.0,7.0,1.0,1.0,2020.0,Coby White,UNC,2.0,True
+Emmitt Williams,2018,26,0.9913,pre_nil,emmitt williams,False,,,,,,,,,False
+Moses Brown,2018,27,0.9909,pre_nil,moses brown,False,,,,,2020.0,Moses Brown,UCLA,2.0,True
+Kevin Porter Jr.,2018,28,0.9907,pre_nil,kevin porter,True,2019.0,30.0,1.0,1.0,2020.0,Kevin Porter Jr.,USC,2.0,True
+Jahvon Quinerly,2018,29,0.9901,pre_nil,jahvon quinerly,False,,,,,,,,,False
+Luguentz Dort,2018,30,0.9895,pre_nil,luguentz dort,False,,,,,2020.0,Luguentz Dort,Arizona State,2.0,True
+Reggie Perry,2018,31,0.9891,pre_nil,reggie perry,True,2020.0,57.0,2.0,2.0,2021.0,Reggie Perry,Mississippi State,3.0,True
+Ayo Dosunmu,2018,32,0.9888,pre_nil,ayo dosunmu,True,2021.0,38.0,2.0,3.0,2022.0,Ayo Dosunmu,Illinois,4.0,True
+Joey Baker,2018,33,0.9887,pre_nil,joey baker,False,,,,,,,,,False
+Brandon Williams,2018,34,0.9886,pre_nil,brandon williams,False,,,,,2022.0,Brandon Williams,Arizona,4.0,True
+Javonte Smart,2018,35,0.9883,pre_nil,javonte smart,False,,,,,2022.0,Javonte Smart,LSU,4.0,True
+David McCormack,2018,36,0.9878,pre_nil,david mccormack,False,,,,,,,,,False
+Tyler Herro,2018,37,0.9876,pre_nil,tyler herro,True,2019.0,13.0,1.0,1.0,2020.0,Tyler Herro,Kentucky,2.0,True
+Taeshon Cherry,2018,38,0.9872,pre_nil,taeshon cherry,False,,,,,,,,,False
+Kira Lewis,2018,39,0.9865,pre_nil,kira lewis,True,2020.0,13.0,1.0,2.0,2021.0,Kira Lewis Jr.,Alabama,3.0,True
+Ignas Brazdeikis,2018,40,0.9859,pre_nil,ignas brazdeikis,True,2019.0,47.0,2.0,1.0,2020.0,Ignas Brazdeikis,Michigan,2.0,True
+Shareef O'Neal,2018,41,0.985,pre_nil,shareef oneal,False,,,,,,,,,False
+Aaron Wiggins,2018,42,0.9845,pre_nil,aaron wiggins,True,2021.0,55.0,2.0,3.0,2022.0,Aaron Wiggins,Maryland,4.0,True
+Courtney Ramey,2018,43,0.9842,pre_nil,courtney ramey,False,,,,,,,,,False
+Cole Swider,2018,44,0.9841,pre_nil,cole swider,False,,,,,2023.0,Cole Swider,"Villanova, Syracuse",5.0,True
+Elijah Weaver,2018,45,0.9832,pre_nil,elijah weaver,False,,,,,,,,,False
+Will Richardson,2018,46,0.9832,pre_nil,will richardson,False,,,,,,,,,False
+David Duke,2018,47,0.9828,pre_nil,david duke,False,,,,,2022.0,David Duke Jr.,Providence,4.0,True
+A.J. Reeves,2018,48,0.9821,pre_nil,aj reeves,False,,,,,,,,,False
+Gerald Liddell,2018,49,0.982,pre_nil,gerald liddell,False,,,,,,,,,False
+Daniel Oturu,2018,50,0.9819,pre_nil,daniel oturu,True,2020.0,33.0,2.0,2.0,2021.0,Daniel Oturu,Minnesota,3.0,True
+Michael Devoe,2018,51,0.9819,pre_nil,michael devoe,False,,,,,,,,,False
+Joey Hauser,2018,52,0.9817,pre_nil,joey hauser,False,,,,,,,,,False
+Brandon Slater,2018,53,0.9817,pre_nil,brandon slater,False,,,,,,,,,False
+Khavon Moore,2018,54,0.9811,pre_nil,khavon moore,False,,,,,,,,,False
+Jules Bernard,2018,55,0.9808,pre_nil,jules bernard,False,,,,,2024.0,Jules Bernard,UCLA,6.0,False
+Francis Okoro,2018,56,0.9807,pre_nil,francis okoro,False,,,,,,,,,False
+Talen Horton-Tucker,2018,57,0.9805,pre_nil,talen hortontucker,True,2019.0,46.0,2.0,1.0,2020.0,Talen Horton-Tucker,Iowa State,2.0,True
+Kamaka Hepa,2018,58,0.98,pre_nil,kamaka hepa,False,,,,,,,,,False
+Jerome Hunter,2018,59,0.9799,pre_nil,jerome hunter,False,,,,,,,,,False
+Joe Wieskamp,2018,60,0.9793,pre_nil,joe wieskamp,True,2021.0,41.0,2.0,3.0,2022.0,Joe Wieskamp,Iowa,4.0,True
+Jalen Carey,2018,61,0.9788,pre_nil,jalen carey,False,,,,,,,,,False
+Darius Days,2018,62,0.9782,pre_nil,darius days,False,,,,,2023.0,Darius Days,LSU,5.0,True
+Robert Woodard,2018,63,0.9782,pre_nil,robert woodard,True,2020.0,40.0,2.0,2.0,2021.0,Robert Woodard II,Mississippi State,3.0,True
+Aaron Nesmith,2018,64,0.978,pre_nil,aaron nesmith,True,2020.0,14.0,1.0,2.0,2021.0,Aaron Nesmith,Vanderbilt,3.0,True
+Nate Laszewski,2018,65,0.9772,pre_nil,nate laszewski,False,,,,,,,,,False
+Marcus Bingham Jr.,2018,66,0.976,pre_nil,marcus bingham,False,,,,,,,,,False
+Landers Nolley,2018,67,0.9752,pre_nil,landers nolley,False,,,,,,,,,False
+Cormac Ryan,2018,68,0.9751,pre_nil,cormac ryan,False,,,,,2026.0,Cormac Ryan,"Stanford, Notre Dame, UNC",8.0,False
+Keyontae Johnson,2018,69,0.974,pre_nil,keyontae johnson,False,,,,,2024.0,Keyontae Johnson,"Florida, Kansas State",6.0,False
+Brandon Johns,2018,70,0.9734,pre_nil,brandon johns,False,,,,,,,,,False
+Leaky Black,2018,71,0.9733,pre_nil,leaky black,False,,,,,2024.0,Leaky Black,UNC,6.0,False
+Devonaire Doutrive,2018,72,0.9731,pre_nil,devonaire doutrive,False,,,,,,,,,False
+Carte'Are Gordon,2018,73,0.9731,pre_nil,carteare gordon,False,,,,,,,,,False
+Miles Norris,2018,74,0.9729,pre_nil,miles norris,False,,,,,2025.0,Miles Norris,"Oregon, City College of San Francisco, UC Santa Barbara",7.0,False
+Jairus Hamilton,2018,75,0.9728,pre_nil,jairus hamilton,False,,,,,,,,,False
+Filip Petrusev,2018,76,0.9725,pre_nil,filip petrusev,True,2021.0,50.0,2.0,3.0,2024.0,Filip Petrušev,Gonzaga,6.0,False
+Jaiden Delaire,2018,77,0.9715,pre_nil,jaiden delaire,False,,,,,,,,,False
+Eric Ayala,2018,78,0.9709,pre_nil,eric ayala,False,,,,,,,,,False
+Luther Muhammad,2018,79,0.9704,pre_nil,luther muhammad,False,,,,,,,,,False
+Noah Locke,2018,80,0.9701,pre_nil,noah locke,False,,,,,,,,,False
+AJ Green,2018,81,0.9693,pre_nil,aj green,False,,,,,2023.0,A.J. Green,University of Northern Iowa,5.0,True
+Jermaine Harris,2018,82,0.9692,pre_nil,jermaine harris,False,,,,,,,,,False
+J'Raan Brooks,2018,83,0.9692,pre_nil,jraan brooks,False,,,,,,,,,False
+Derek Culver,2018,84,0.9689,pre_nil,derek culver,False,,,,,,,,,False
+David Singleton,2018,85,0.9684,pre_nil,david singleton,False,,,,,,,,,False
+Robby Carmody,2018,86,0.9677,pre_nil,robby carmody,False,,,,,,,,,False
+Prentiss Hubb,2018,87,0.967,pre_nil,prentiss hubb,False,,,,,,,,,False
+Pete Nance,2018,88,0.9654,pre_nil,pete nance,False,,,,,2024.0,Pete Nance,"Northwestern, UNC",6.0,False
+Kaden Archie,2018,89,0.9645,pre_nil,kaden archie,False,,,,,,,,,False
+James Akinjo,2018,90,0.9645,pre_nil,james akinjo,False,,,,,,,,,False
+Tyger Campbell,2018,91,0.9643,pre_nil,tyger campbell,False,,,,,,,,,False
+Dalano Banton,2018,92,0.9641,pre_nil,dalano banton,True,2021.0,46.0,2.0,3.0,2022.0,Dalano Banton,Nebraska,4.0,True
+Matthew Mayer,2018,93,0.9639,pre_nil,matthew mayer,False,,,,,,,,,False
+Isaiah Mucius,2018,94,0.9638,pre_nil,isaiah mucius,False,,,,,,,,,False
+Trey McGowens,2018,95,0.9635,pre_nil,trey mcgowens,False,,,,,,,,,False
+Foster Loyer,2018,96,0.9633,pre_nil,foster loyer,False,,,,,,,,,False
+Jared Butler,2018,97,0.9625,pre_nil,jared butler,True,2021.0,40.0,2.0,3.0,2022.0,Jared Butler,Baylor,4.0,True
+Matthias Tass,2018,98,0.9622,pre_nil,matthias tass,False,,,,,,,,,False
+Jaelin Llewellyn,2018,99,0.961,pre_nil,jaelin llewellyn,False,,,,,,,,,False
+Dane Goodwin,2018,100,0.9607,pre_nil,dane goodwin,False,,,,,,,,,False
+Gabe Brown,2018,101,0.9597,pre_nil,gabe brown,False,,,,,,,,,False
+Jaxson Hayes,2018,102,0.9592,pre_nil,jaxson hayes,True,2019.0,8.0,1.0,1.0,2020.0,Jaxson Hayes,Texas,2.0,True
+Jaedon LeDee,2018,103,0.9584,pre_nil,jaedon ledee,False,,,,,,,,,False
+Manny Bates,2018,104,0.9582,pre_nil,manny bates,False,,,,,,,,,False
+Nate Hinton,2018,105,0.9578,pre_nil,nate hinton,False,,,,,2021.0,Nate Hinton,Houston,3.0,True
+Antwann Jones,2018,106,0.9575,pre_nil,antwann jones,False,,,,,,,,,False
+David DeJulius,2018,107,0.9571,pre_nil,david dejulius,False,,,,,,,,,False
+DJ Burns Jr.,2018,108,0.9561,pre_nil,dj burns,False,,,,,,,,,False
+Jamal Bey,2018,109,0.954,pre_nil,jamal bey,False,,,,,,,,,False
+Marcus Zegarowski,2018,110,0.9538,pre_nil,marcus zegarowski,True,2021.0,49.0,2.0,3.0,,,,,False
+Amanze Ngumezi,2018,111,0.9518,pre_nil,amanze ngumezi,False,,,,,,,,,False
+Matt Bradley,2018,112,0.9508,pre_nil,matt bradley,False,,,,,,,,,False
+Torrence Watson,2018,113,0.9498,pre_nil,torrence watson,False,,,,,,,,,False
+Miller Kopp,2018,114,0.9492,pre_nil,miller kopp,False,,,,,,,,,False
+Jordan McCabe,2018,115,0.9488,pre_nil,jordan mccabe,False,,,,,,,,,False
+Tevian Jones,2018,116,0.9467,pre_nil,tevian jones,False,,,,,,,,,False
+Josh LeBlanc,2018,117,0.9441,pre_nil,josh leblanc,False,,,,,,,,,False
+DJ Stewart,2018,118,0.943,pre_nil,dj stewart,False,,,,,,,,,False
+Damezi Anderson,2018,119,0.9427,pre_nil,damezi anderson,False,,,,,,,,,False
+Au'Diese Toney,2018,120,0.9426,pre_nil,audiese toney,False,,,,,,,,,False
+Zion Griffin,2018,121,0.9423,pre_nil,zion griffin,False,,,,,,,,,False
+Omar Thielemans,2018,122,0.9418,pre_nil,omar thielemans,False,,,,,,,,,False
+Noah Kirkwood,2018,123,0.9414,pre_nil,noah kirkwood,False,,,,,,,,,False
+Jeenathan Williams,2018,124,0.9413,pre_nil,nate williams,False,,,,,2023.0,Nate Williams,Buffalo,5.0,True
+Colin Castleton,2018,125,0.9412,pre_nil,colin castleton,False,,,,,2024.0,Colin Castleton,"Michigan, Florida",6.0,False
+Timmy Allen,2018,126,0.9411,pre_nil,timmy allen,False,,,,,2024.0,Timmy Allen,"Utah, Texas",6.0,False
+Francisco Caffaro,2018,127,0.941,pre_nil,francisco caffaro,False,,,,,,,,,False
+Both Gach,2018,128,0.9406,pre_nil,both gach,False,,,,,,,,,False
+Tyler Harris,2018,129,0.9406,pre_nil,tyler harris,False,,,,,,,,,False
+Montez Mathis,2018,130,0.9402,pre_nil,montez mathis,False,,,,,,,,,False
+Robert Phinisee,2018,131,0.9401,pre_nil,robert phinisee,False,,,,,,,,,False
+Dwayne Cohill,2018,132,0.9398,pre_nil,dwayne cohill,False,,,,,,,,,False
+Ignas Sargiunas,2018,133,0.9398,pre_nil,ignas sargiunas,False,,,,,,,,,False
+Keyshawn Embery,2018,134,0.9393,pre_nil,keyshawn embery,False,,,,,,,,,False
+Saddiq Bey,2018,135,0.9392,pre_nil,saddiq bey,True,2020.0,19.0,1.0,2.0,2021.0,Saddiq Bey,Villanova,3.0,True
+Ian Steere,2018,136,0.9383,pre_nil,ian steere,False,,,,,,,,,False
+Elias Valtonen,2018,137,0.9378,pre_nil,elias valtonen,False,,,,,,,,,False
+Aaron Henry,2018,138,0.9373,pre_nil,aaron henry,False,,,,,2022.0,Aaron Henry,Michigan State,4.0,True
+Ochai Agbaji,2018,139,0.9361,pre_nil,ochai agbaji,True,2022.0,14.0,1.0,4.0,2023.0,Ochai Agbaji,Kansas,5.0,True
+Jordan Lathon,2018,140,0.9359,pre_nil,jordan lathon,False,,,,,,,,,False
+Jericole Hellems,2018,141,0.9358,pre_nil,jericole hellems,False,,,,,,,,,False
+Blake Hinson,2018,142,0.9345,pre_nil,blake hinson,False,,,,,2026.0,Blake Hinson,"Ole Miss, Iowa State, Pitt",8.0,False
+Bryce Wills,2018,143,0.9342,pre_nil,bryce wills,False,,,,,,,,,False
+Jamal Bieniemy,2018,144,0.9336,pre_nil,jamal bieniemy,False,,,,,,,,,False
+Jake Forrester,2018,145,0.9334,pre_nil,jake forrester,False,,,,,,,,,False
+Jacobi Gordon,2018,146,0.9333,pre_nil,jacobi gordon,False,,,,,,,,,False
+Bryce Hamilton,2018,147,0.9324,pre_nil,bryce hamilton,False,,,,,,,,,False
+Eric Hunter,2018,148,0.9324,pre_nil,eric hunter,False,,,,,,,,,False
+Kendric Davis,2018,149,0.9323,pre_nil,kendric davis,False,,,,,,,,,False
+Trevion Williams,2018,150,0.9322,pre_nil,trevion williams,False,,,,,,,,,False
+Chet Holmgren,2021,1,1.0,post_nil,chet holmgren,True,2022.0,2.0,1.0,1.0,2024.0,Chet Holmgren,Gonzaga,3.0,True
+Paolo Banchero,2021,2,0.9994,post_nil,paolo banchero,True,2022.0,1.0,1.0,1.0,2023.0,Paolo Banchero,Duke,2.0,True
+Shaedon Sharpe,2021,3,0.9992,post_nil,shaedon sharpe,True,2022.0,7.0,1.0,1.0,2023.0,Shaedon Sharpe,Kentucky,2.0,True
+Jaden Hardy,2021,4,0.999,post_nil,jaden hardy,True,2022.0,37.0,2.0,1.0,2023.0,Jaden Hardy,,2.0,True
+Emoni Bates,2021,5,0.9987,post_nil,emoni bates,True,2023.0,49.0,2.0,2.0,2024.0,Emoni Bates,"Memphis, Eastern Michigan",3.0,True
+Jalen Duren,2021,6,0.9985,post_nil,jalen duren,True,2022.0,13.0,1.0,1.0,2023.0,Jalen Duren,Memphis,2.0,True
+Jabari Smith,2021,7,0.998,post_nil,jabari smith,True,2022.0,3.0,1.0,1.0,2023.0,Jabari Smith Jr.,Auburn,2.0,True
+Patrick Baldwin Jr.,2021,8,0.9978,post_nil,patrick baldwin,True,2022.0,28.0,1.0,1.0,2023.0,Patrick Baldwin Jr.,UW-Milwaukee,2.0,True
+Kennedy Chandler,2021,9,0.9966,post_nil,kennedy chandler,True,2022.0,38.0,2.0,1.0,2023.0,Kennedy Chandler,Tennessee,2.0,True
+Scoot Henderson,2021,10,0.9965,post_nil,scoot henderson,True,2023.0,3.0,1.0,2.0,2024.0,Scoot Henderson,,3.0,True
+Caleb Houstan,2021,11,0.9964,post_nil,caleb houstan,True,2022.0,32.0,2.0,1.0,2023.0,Caleb Houstan,Michigan,2.0,True
+Peyton Watson,2021,12,0.9962,post_nil,peyton watson,True,2022.0,30.0,1.0,1.0,2023.0,Peyton Watson,UCLA,2.0,True
+JD Davison,2021,13,0.9947,post_nil,jd davison,True,2022.0,53.0,2.0,1.0,2023.0,JD Davison,Alabama,2.0,True
+Kendall Brown,2021,14,0.9946,post_nil,kendall brown,True,2022.0,48.0,2.0,1.0,2023.0,Kendall Brown,Baylor,2.0,True
+TyTy Washington,2021,15,0.9943,post_nil,tyty washington,True,2022.0,29.0,1.0,1.0,2023.0,TyTy Washington Jr.,Kentucky,2.0,True
+Daimion Collins,2021,16,0.994,post_nil,daimion collins,False,,,,,,,,,False
+Moussa Diabate,2021,17,0.9934,post_nil,moussa diabate,True,2022.0,43.0,2.0,1.0,2023.0,Moussa Diabaté,Michigan,2.0,True
+AJ Griffin,2021,18,0.9934,post_nil,aj griffin,True,2022.0,16.0,1.0,1.0,2023.0,AJ Griffin,Duke,2.0,True
+Harrison Ingram,2021,19,0.9934,post_nil,harrison ingram,True,2024.0,48.0,2.0,3.0,2025.0,Harrison Ingram,"Stanford, UNC",4.0,True
+Max Christie,2021,20,0.9928,post_nil,max christie,True,2022.0,35.0,2.0,1.0,2023.0,Max Christie,Michigan State,2.0,True
+Hunter Sallis,2021,21,0.9924,post_nil,hunter sallis,False,,,,,2026.0,Hunter Sallis,"Gonzaga, Wake Forest",5.0,True
+Michael Foster,2021,22,0.9924,post_nil,michael foster,False,,,,,2023.0,Michael Foster Jr.,,2.0,True
+Trevor Keels,2021,23,0.9918,post_nil,trevor keels,True,2022.0,42.0,2.0,1.0,2023.0,Trevor Keels,Duke,2.0,True
+Aminu Mohammed,2021,24,0.9915,post_nil,aminu mohammed,False,,,,,,,,,False
+Matthew Cleveland,2021,25,0.9911,post_nil,matthew cleveland,False,,,,,,,,,False
+Brandon Huntley-Hatfield,2021,26,0.9901,post_nil,brandon huntleyhatfield,False,,,,,,,,,False
+Efton Reid,2021,27,0.9901,post_nil,efton reid,False,,,,,,,,,False
+Nate Bittle,2021,28,0.99,post_nil,nate bittle,False,,,,,,,,,False
+Bryce McGowens,2021,29,0.9899,post_nil,bryce mcgowens,True,2022.0,40.0,2.0,1.0,2023.0,Bryce McGowens,Nebraska,2.0,True
+Tamar Bates,2021,30,0.9892,post_nil,tamar bates,False,,,,,,,,,False
+Enoch Boakye,2021,31,0.9892,post_nil,enoch boakye,False,,,,,,,,,False
+Benny Williams,2021,32,0.9885,post_nil,benny williams,False,,,,,,,,,False
+Nolan Hickman,2021,33,0.9885,post_nil,nolan hickman,False,,,,,,,,,False
+Manny Obaseki,2021,34,0.9878,post_nil,manny obaseki,False,,,,,,,,,False
+Charles Bediako,2021,35,0.9868,post_nil,charles bediako,False,,,,,,,,,False
+Jaylon Tyson,2021,36,0.9867,post_nil,jaylon tyson,True,2024.0,20.0,1.0,3.0,2025.0,Jaylon Tyson,"Texas, Texas Tech, California",4.0,True
+Tyrese Hunter,2021,37,0.9863,post_nil,tyrese hunter,False,,,,,,,,,False
+Malaki Branham,2021,38,0.9861,post_nil,malaki branham,True,2022.0,20.0,1.0,1.0,2023.0,Malaki Branham,Ohio State,2.0,True
+Bryce Hopkins,2021,39,0.9857,post_nil,bryce hopkins,False,,,,,,,,,False
+Jonas Aidoo,2021,40,0.9851,post_nil,jonas aidoo,False,,,,,,,,,False
+Langston Love,2021,41,0.9847,post_nil,langston love,False,,,,,,,,,False
+Kowacie Reeves,2021,42,0.9843,post_nil,kowacie reeves,False,,,,,,,,,False
+Jalen Warley,2021,43,0.9841,post_nil,jalen warley,False,,,,,,,,,False
+Trey Kaufman-Renn,2021,44,0.9832,post_nil,trey kaufmanrenn,False,,,,,,,,,False
+Josh Minott,2021,45,0.9831,post_nil,josh minott,True,2022.0,45.0,2.0,1.0,2023.0,Josh Minott,Memphis,2.0,True
+Kobe Bufkin,2021,46,0.9831,post_nil,kobe bufkin,True,2023.0,15.0,1.0,2.0,2024.0,Kobe Bufkin,Michigan,3.0,True
+Frankie Collins,2021,47,0.9821,post_nil,frankie collins,False,,,,,,,,,False
+DaRon Holmes,2021,48,0.9819,post_nil,daron holmes,True,2024.0,22.0,1.0,3.0,2026.0,DaRon Holmes,Dayton,5.0,True
+Arthur Kaluma,2021,49,0.9818,post_nil,arthur kaluma,False,,,,,,,,,False
+Zach Clemence,2021,50,0.98,post_nil,zach clemence,False,,,,,,,,,False
+Jordan Hawkins,2021,51,0.98,post_nil,jordan hawkins,True,2023.0,14.0,1.0,2.0,2024.0,Jordan Hawkins,UConn,3.0,True
+Daeshun Ruffin,2021,52,0.9795,post_nil,daeshun ruffin,False,,,,,,,,,False
+Jordan Longino,2021,53,0.9793,post_nil,jordan longino,False,,,,,,,,,False
+Jaden Akins,2021,54,0.9792,post_nil,jaden akins,False,,,,,,,,,False
+Justice Williams,2021,55,0.9791,post_nil,justice williams,False,,,,,,,,,False
+Kaden Perry,2021,56,0.9789,post_nil,kaden perry,False,,,,,,,,,False
+Samson Johnson,2021,57,0.9788,post_nil,samson johnson,False,,,,,,,,,False
+Will McClendon,2021,58,0.9783,post_nil,will mcclendon,False,,,,,,,,,False
+Rahsool Diggins,2021,59,0.9778,post_nil,rahsool diggins,False,,,,,,,,,False
+Julian Reese,2021,60,0.9773,post_nil,julian reese,False,,,,,2026.0,Julian Reese,Maryland,5.0,True
+Pierre Brooks,2021,61,0.9768,post_nil,pierre brooks,False,,,,,,,,,False
+Jahmai Mashack,2021,62,0.9766,post_nil,jahmai mashack,True,2025.0,59.0,2.0,4.0,2026.0,Jahmai Mashack,Tennessee,5.0,True
+Zion Harmon,2021,63,0.9765,post_nil,zion harmon,False,,,,,,,,,False
+Lawson Lovering,2021,64,0.9763,post_nil,lawson lovering,False,,,,,2026.0,Lawson Lovering,"Colorado, Utah",5.0,True
+Caleb Furst,2021,65,0.976,post_nil,caleb furst,False,,,,,,,,,False
+Dontrez Styles,2021,66,0.976,post_nil,dontrez styles,False,,,,,,,,,False
+Dallan Coleman,2021,67,0.9748,post_nil,dallan coleman,False,,,,,,,,,False
+D'Marco Dunn,2021,68,0.9744,post_nil,dmarco dunn,False,,,,,,,,,False
+Ryan Nembhard,2021,69,0.9742,post_nil,ryan nembhard,False,,,,,2026.0,Ryan Nembhard,"Creighton, Gonzaga",5.0,True
+Isa Silva,2021,70,0.974,post_nil,isa silva,False,,,,,,,,,False
+John Butler,2021,71,0.9736,post_nil,john butler,False,,,,,2023.0,John Butler,Florida State,2.0,True
+Ernest Ross,2021,72,0.9731,post_nil,ernest ross,False,,,,,,,,,False
+Logan Duncomb,2021,73,0.9718,post_nil,logan duncomb,False,,,,,,,,,False
+Mason Miller,2021,74,0.9716,post_nil,mason miller,False,,,,,,,,,False
+KJ Adams,2021,75,0.9713,post_nil,kj adams,False,,,,,,,,,False
+Trey Alexander,2021,76,0.9709,post_nil,trey alexander,False,,,,,2025.0,Trey Alexander,Creighton,4.0,True
+Fanbo Zeng,2021,77,0.9708,post_nil,fanbo zeng,False,,,,,,,,,False
+Jackson Grant,2021,78,0.9707,post_nil,jackson grant,False,,,,,,,,,False
+Roosevelt Wheeler,2021,79,0.9703,post_nil,roosevelt wheeler,False,,,,,,,,,False
+Malik Thomas,2021,80,0.9695,post_nil,malik thomas,False,,,,,,,,,False
+Mike James,2021,81,0.9691,post_nil,mike james,False,,,,,,,,,False
+Brandon Murray,2021,82,0.9678,post_nil,brandon murray,False,,,,,,,,,False
+Brandon Weston,2021,83,0.9677,post_nil,brandon weston,False,,,,,,,,,False
+Shane Nowell,2021,84,0.967,post_nil,shane nowell,False,,,,,,,,,False
+Jakai Robinson,2021,85,0.9669,post_nil,jakai robinson,False,,,,,,,,,False
+Devin Carter,2021,86,0.9661,post_nil,devin carter,True,2024.0,13.0,1.0,3.0,2025.0,Devin Carter,"South Carolina, Providence",4.0,True
+CJ Noland,2021,87,0.9655,post_nil,cj noland,False,,,,,,,,,False
+K.J. Simpson,2021,88,0.9655,post_nil,kj simpson,True,2024.0,42.0,2.0,3.0,2025.0,KJ Simpson,Colorado,4.0,True
+Taine Murray,2021,89,0.9655,post_nil,taine murray,False,,,,,,,,,False
+Quincy Allen,2021,90,0.9642,post_nil,quincy allen,False,,,,,,,,,False
+Ahamad Bynum,2021,91,0.964,post_nil,ahamad bynum,False,,,,,,,,,False
+Stevie Mitchell,2021,92,0.9638,post_nil,stevie mitchell,False,,,,,,,,,False
+Corey Floyd Jr.,2021,93,0.9634,post_nil,corey floyd,False,,,,,,,,,False
+RJ Melendez,2021,94,0.9619,post_nil,rj melendez,False,,,,,,,,,False
+Alex Karaban,2021,95,0.9616,post_nil,alex karaban,False,,,,,,,,,False
+Bobby Pettiford,2021,96,0.9609,post_nil,bobby pettiford,False,,,,,,,,,False
+Chance Moore,2021,97,0.9608,post_nil,chance moore,False,,,,,,,,,False
+Nnanna Njoku,2021,98,0.9602,post_nil,nnanna njoku,False,,,,,,,,,False
+Terquavion Smith,2021,99,0.96,post_nil,terquavion smith,False,,,,,2024.0,Terquavion Smith,NC State,3.0,True
+Shane Dezonie,2021,100,0.9595,post_nil,shane dezonie,False,,,,,,,,,False
+Mouhamed Gueye,2021,101,0.9576,post_nil,mouhamed gueye,True,2023.0,39.0,2.0,2.0,2024.0,Mouhamed Gueye,Washington State,3.0,True
+Johnathan Lawson,2021,102,0.9575,post_nil,johnathan lawson,False,,,,,,,,,False
+Luke Goode,2021,103,0.9574,post_nil,luke goode,False,,,,,,,,,False
+Casey Simmons,2021,104,0.9556,post_nil,casey simmons,False,,,,,,,,,False
+Wilhelm Breidenbach,2021,105,0.9546,post_nil,wilhelm breidenbach,False,,,,,,,,,False
+Bensley Joseph,2021,106,0.9544,post_nil,bensley joseph,False,,,,,,,,,False
+Brandin Podziemski,2021,107,0.9512,post_nil,brandin podziemski,True,2023.0,19.0,1.0,2.0,2024.0,Brandin Podziemski,"Illinois, Santa Clara",3.0,True
+Wesley Cardet Jr.,2021,108,0.9501,post_nil,wesley cardet,False,,,,,,,,,False
+Jaylen Blakes,2021,109,0.9495,post_nil,jaylen blakes,False,,,,,,,,,False
+Jusaun Holt,2021,110,0.9478,post_nil,jusaun holt,False,,,,,,,,,False
+Stefan Todorovic,2021,111,0.9468,post_nil,stefan todorovic,False,,,,,,,,,False
+Emarion Ellis,2021,112,0.9453,post_nil,emarion ellis,False,,,,,,,,,False
+Ike Cornish,2021,113,0.944,post_nil,ike cornish,False,,,,,,,,,False
+Jeremy Sochan,2021,114,0.9436,post_nil,jeremy sochan,True,2022.0,9.0,1.0,1.0,2023.0,Jeremy Sochan,Baylor,2.0,True
+Emanuel Sharp,2021,115,0.9422,post_nil,emanuel sharp,False,,,,,,,,,False
+Cam Carter,2021,116,0.9402,post_nil,cam carter,False,,,,,,,,,False
+Isaiah Barnes,2021,117,0.94,post_nil,isaiah barnes,False,,,,,,,,,False
+Kyle Cuffe Jr.,2021,118,0.94,post_nil,kyle cuffe,False,,,,,,,,,False
+Blake Wesley,2021,119,0.9397,post_nil,blake wesley,True,2022.0,25.0,1.0,1.0,2023.0,Blake Wesley,Notre Dame,2.0,True
+Ryan Mutombo,2021,120,0.9397,post_nil,ryan mutombo,False,,,,,,,,,False
+Cesare Edwards,2021,121,0.9393,post_nil,cesare edwards,False,,,,,,,,,False
+Wade Taylor,2021,122,0.9393,post_nil,wade taylor,False,,,,,,,,,False
+Dominick Barlow,2021,123,0.939,post_nil,dominick barlow,False,,,,,2023.0,Dominick Barlow,,2.0,True
+David Joplin,2021,124,0.9387,post_nil,david joplin,False,,,,,,,,,False
+Miles Kelly,2021,125,0.9382,post_nil,miles kelly,False,,,,,2026.0,Miles Kelly,"Georgia Tech, Auburn",5.0,True
+Sam Onu,2021,126,0.938,post_nil,sam onu,False,,,,,,,,,False
+Chucky Hepburn,2021,127,0.9378,post_nil,chucky hepburn,False,,,,,2026.0,Chucky Hepburn,"Wisconsin, Louisville",5.0,True
+Wooga Poplar,2021,128,0.9378,post_nil,wooga poplar,False,,,,,,,,,False
+Darius Johnson,2021,129,0.9364,post_nil,darius johnson,False,,,,,,,,,False
+Tucker DeVries,2021,130,0.9359,post_nil,tucker devries,False,,,,,,,,,False
+Elijah Tucker,2021,131,0.9356,post_nil,elijah tucker,False,,,,,,,,,False
+Jacobi Wright,2021,132,0.9353,post_nil,jacobi wright,False,,,,,,,,,False
+Jordan Riley,2021,133,0.9348,post_nil,jordan riley,False,,,,,,,,,False
+Rafael Castro,2021,134,0.9337,post_nil,rafael castro,False,,,,,,,,,False
+Tyler Powell,2021,135,0.9319,post_nil,tyler powell,False,,,,,,,,,False
+Zhuric Phelps,2021,136,0.9319,post_nil,zhuric phelps,False,,,,,,,,,False
+Cameron Hildreth,2021,137,0.9303,post_nil,cameron hildreth,False,,,,,,,,,False
+Jerrell Colbert,2021,138,0.9303,post_nil,jerrell colbert,False,,,,,,,,,False
+Kaleb Washington,2021,139,0.9295,post_nil,kaleb washington,False,,,,,,,,,False
+Sean Pedulla,2021,140,0.9271,post_nil,sean pedulla,False,,,,,2026.0,Sean Pedulla,"Virginia Tech, Ole Miss",5.0,True
+J.R. Konieczny,2021,141,0.9258,post_nil,konieczny,False,,,,,,,,,False
+Will Shaver,2021,142,0.9249,post_nil,will shaver,False,,,,,,,,,False
+A.J. Neal Jr.,2021,143,0.9248,post_nil,aj neal,False,,,,,,,,,False
+Will Tschetter,2021,144,0.9243,post_nil,will tschetter,False,,,,,,,,,False
+Ramon Walker Jr.,2021,145,0.9239,post_nil,ramon walker,False,,,,,,,,,False
+Malachi Smith,2021,146,0.9234,post_nil,malachi smith,False,,,,,,,,,False
+John Camden,2021,147,0.9227,post_nil,john camden,False,,,,,,,,,False
+Ja'Vier Francis,2021,148,0.9227,post_nil,javier francis,False,,,,,,,,,False
+Tyler Beard,2021,149,0.9224,post_nil,tyler beard,False,,,,,,,,,False
+Justyn Fernandez,2021,150,0.9212,post_nil,justyn fernandez,False,,,,,,,,,False
+James Wiseman,2019,1,0.9999,pre_nil,james wiseman,True,2020.0,2.0,1.0,1.0,2021.0,James Wiseman,Memphis,2.0,True
+Anthony Edwards,2019,2,0.9994,pre_nil,anthony edwards,True,2020.0,1.0,1.0,1.0,2021.0,Anthony Edwards,Georgia,2.0,True
+Isaiah Stewart,2019,3,0.9992,pre_nil,isaiah stewart,True,2020.0,16.0,1.0,1.0,2021.0,Isaiah Stewart,Washington,2.0,True
+Cole Anthony,2019,4,0.9992,pre_nil,cole anthony,True,2020.0,15.0,1.0,1.0,2021.0,Cole Anthony,UNC,2.0,True
+RJ Hampton,2019,5,0.9983,pre_nil,rj hampton,True,2020.0,24.0,1.0,1.0,2021.0,R.J. Hampton,,2.0,True
+Vernon Carey,2019,6,0.9982,pre_nil,vernon carey,True,2020.0,32.0,2.0,1.0,2021.0,Vernon Carey Jr.,Duke,2.0,True
+Scottie Lewis,2019,7,0.9973,pre_nil,scottie lewis,True,2021.0,56.0,2.0,2.0,2022.0,Scottie Lewis,Florida,3.0,True
+Jaden McDaniels,2019,8,0.9969,pre_nil,jaden mcdaniels,True,2020.0,28.0,1.0,1.0,2021.0,Jaden McDaniels,Washington,2.0,True
+Nico Mannion,2019,9,0.9967,pre_nil,nico mannion,True,2020.0,48.0,2.0,1.0,2021.0,Nico Mannion,Arizona,2.0,True
+Tyrese Maxey,2019,10,0.9963,pre_nil,tyrese maxey,True,2020.0,21.0,1.0,1.0,2021.0,Tyrese Maxey,Kentucky,2.0,True
+Kahlil Whitney,2019,11,0.9957,pre_nil,kahlil whitney,False,,,,,,,,,False
+Matthew Hurt,2019,12,0.9957,pre_nil,matthew hurt,False,,,,,2024.0,Matthew Hurt,Duke,5.0,True
+Josh Green,2019,13,0.9953,pre_nil,josh green,True,2020.0,18.0,1.0,1.0,2021.0,Josh Green,Arizona,2.0,True
+N'Faly Dante,2019,14,0.9952,pre_nil,nfaly dante,False,,,,,2025.0,N'Faly Dante,Oregon,6.0,False
+Precious Achiuwa,2019,15,0.995,pre_nil,precious achiuwa,True,2020.0,20.0,1.0,1.0,2021.0,Precious Achiuwa,Memphis,2.0,True
+Jeremiah Robinson-Earl,2019,16,0.9948,pre_nil,jeremiah robinsonearl,True,2021.0,32.0,2.0,2.0,2022.0,Jeremiah Robinson-Earl,Villanova,3.0,True
+Bryan Antoine,2019,17,0.9939,pre_nil,bryan antoine,False,,,,,,,,,False
+Trendon Watford,2019,18,0.9934,pre_nil,trendon watford,False,,,,,2022.0,Trendon Watford,LSU,3.0,True
+Samuell Williamson,2019,19,0.993,pre_nil,samuell williamson,False,,,,,,,,,False
+Isaiah Mobley,2019,20,0.9924,pre_nil,isaiah mobley,True,2022.0,49.0,2.0,3.0,2023.0,Isaiah Mobley,USC,4.0,True
+Tre Mann,2019,21,0.9919,pre_nil,tre mann,True,2021.0,18.0,1.0,2.0,2022.0,Tre Mann,Florida,3.0,True
+Josiah-Jordan James,2019,22,0.9913,pre_nil,josiahjordan james,False,,,,,,,,,False
+LaMelo Ball,2019,23,0.9912,pre_nil,lamelo ball,True,2020.0,3.0,1.0,1.0,2021.0,LaMelo Ball,,2.0,True
+Keion Brooks,2019,24,0.9909,pre_nil,keion brooks,False,,,,,2025.0,Keion Brooks Jr.,"Kentucky, Washington",6.0,False
+Onyeka Okongwu,2019,25,0.9907,pre_nil,onyeka okongwu,True,2020.0,6.0,1.0,1.0,2021.0,Onyeka Okongwu,USC,2.0,True
+Patrick Williams,2019,26,0.9906,pre_nil,patrick williams,True,2020.0,4.0,1.0,1.0,2021.0,Patrick Williams,Florida State,2.0,True
+Armando Bacot,2019,27,0.9903,pre_nil,armando bacot,False,,,,,,,,,False
+C.J. Walker,2019,28,0.9903,pre_nil,cj walker,False,,,,,,,,,False
+Wendell Moore,2019,29,0.9898,pre_nil,wendell moore,True,2022.0,26.0,1.0,3.0,2023.0,Wendell Moore Jr.,Duke,4.0,True
+Trayce Jackson-Davis,2019,30,0.9889,pre_nil,trayce jacksondavis,True,2023.0,57.0,2.0,4.0,2024.0,Trayce Jackson-Davis,Indiana,5.0,True
+Oscar Tshiebwe,2019,31,0.9888,pre_nil,oscar tshiebwe,False,,,,,2024.0,Oscar Tshiebwe,"West Virginia, Kentucky",5.0,True
+Jahmi'us Ramsey,2019,32,0.9886,pre_nil,jahmius ramsey,True,2020.0,43.0,2.0,1.0,2021.0,Jahmi'us Ramsey,Texas Tech,2.0,True
+Johnny Juzang,2019,33,0.9884,pre_nil,johnny juzang,False,,,,,2023.0,Johnny Juzang,"Kentucky, UCLA",4.0,True
+DJ Carton,2019,34,0.988,pre_nil,dj carton,False,,,,,2024.0,D.J. Carton,"Ohio State, Marquette",5.0,True
+Will Baker,2019,35,0.9879,pre_nil,will baker,False,,,,,,,,,False
+Isaac Okoro,2019,36,0.9871,pre_nil,isaac okoro,True,2020.0,5.0,1.0,1.0,2021.0,Isaac Okoro,Auburn,2.0,True
+Cassius Stanley,2019,37,0.987,pre_nil,cassius stanley,True,2020.0,54.0,2.0,1.0,2021.0,Cassius Stanley,Duke,2.0,True
+Boogie Ellis,2019,38,0.9868,pre_nil,boogie ellis,False,,,,,,,,,False
+Rocket Watts,2019,39,0.9865,pre_nil,rocket watts,False,,,,,,,,,False
+Zeke Nnaji,2019,40,0.9854,pre_nil,zeke nnaji,True,2020.0,22.0,1.0,1.0,2021.0,Zeke Nnaji,Arizona,2.0,True
+Jalen Lecque,2019,41,0.9846,pre_nil,jalen lecque,False,,,,,2020.0,Jalen Lecque,,1.0,True
+Addison Patterson,2019,42,0.9842,pre_nil,addison patterson,False,,,,,,,,,False
+Drew Timme,2019,43,0.9829,pre_nil,drew timme,False,,,,,2025.0,Drew Timme,Gonzaga,6.0,False
+EJ Liddell,2019,44,0.9827,pre_nil,ej liddell,True,2022.0,41.0,2.0,3.0,2024.0,E.J. Liddell,Ohio State,5.0,True
+Omar Payne,2019,45,0.9818,pre_nil,omar payne,False,,,,,,,,,False
+Kofi Cockburn,2019,46,0.9818,pre_nil,kofi cockburn,False,,,,,,,,,False
+De'Vion Harmon,2019,47,0.9814,pre_nil,devion harmon,False,,,,,,,,,False
+Anton Watson,2019,48,0.9812,pre_nil,anton watson,False,,,,,2025.0,Anton Watson,Gonzaga,6.0,False
+Zach Harvey,2019,49,0.9812,pre_nil,zach harvey,False,,,,,,,,,False
+Alonzo Gaffney,2019,50,0.9804,pre_nil,alonzo gaffney,False,,,,,,,,,False
+Kai Jones,2019,51,0.9804,pre_nil,kai jones,True,2021.0,19.0,1.0,2.0,2022.0,Kai Jones,Texas,3.0,True
+DJ Jeffries,2019,52,0.9801,pre_nil,dj jeffries,False,,,,,,,,,False
+Jalen Wilson,2019,53,0.98,pre_nil,jalen wilson,True,2023.0,51.0,2.0,4.0,2024.0,Jalen Wilson,Kansas,5.0,True
+Harlond Beverly,2019,54,0.9796,pre_nil,harlond beverly,False,,,,,,,,,False
+Aidan Igiehon,2019,55,0.9794,pre_nil,aidan igiehon,False,,,,,,,,,False
+Casey Morsell,2019,56,0.9789,pre_nil,casey morsell,False,,,,,,,,,False
+Justin Moore,2019,57,0.9785,pre_nil,justin moore,False,,,,,,,,,False
+Lester Quinones,2019,58,0.9781,pre_nil,lester quinones,False,,,,,2023.0,Lester Quiñones,Memphis,4.0,True
+Max Agbonkpolo,2019,59,0.978,pre_nil,max agbonkpolo,False,,,,,,,,,False
+Pavel Zakharov,2019,60,0.978,pre_nil,pavel zakharov,False,,,,,,,,,False
+Malik Hall,2019,61,0.9775,pre_nil,malik hall,False,,,,,,,,,False
+Romeo Weems,2019,62,0.977,pre_nil,romeo weems,False,,,,,,,,,False
+Terry Armstrong,2019,63,0.9768,pre_nil,terry armstrong,False,,,,,,,,,False
+Tristan Enaruna,2019,64,0.9763,pre_nil,tristan enaruna,False,,,,,2026.0,Tristan Enaruna,"Kansas, Iowa State, Cleveland State University",7.0,False
+Santiago Aldama,2019,65,0.9759,pre_nil,santi aldama,True,2021.0,30.0,1.0,2.0,2022.0,Santi Aldama,Loyola (MD),3.0,True
+James Bouknight,2019,66,0.9748,pre_nil,james bouknight,True,2021.0,11.0,1.0,2.0,2022.0,James Bouknight,UConn,3.0,True
+Greg Gantt,2019,67,0.9743,pre_nil,greg gantt,False,,,,,,,,,False
+Kadin Shedrick,2019,68,0.9737,pre_nil,kadin shedrick,False,,,,,,,,,False
+Makhi Mitchell,2019,69,0.9731,pre_nil,makhi mitchell,False,,,,,,,,,False
+Christian Brown,2019,70,0.973,pre_nil,christian brown,False,,,,,,,,,False
+Eric Dixon,2019,71,0.973,pre_nil,eric dixon,False,,,,,,,,,False
+Anthony Harris,2019,72,0.9729,pre_nil,anthony harris,False,,,,,,,,,False
+Donovan Williams,2019,73,0.9725,pre_nil,donovan williams,False,,,,,2023.0,Donovan Williams,"Texas, UNLV",4.0,True
+Isaac Johnson,2019,74,0.9717,pre_nil,isaac johnson,False,,,,,,,,,False
+Symir Torrence,2019,75,0.9713,pre_nil,symir torrence,False,,,,,,,,,False
+P.J. Fuller,2019,76,0.9712,pre_nil,pj fuller,False,,,,,,,,,False
+Balsa Koprivica,2019,77,0.971,pre_nil,balsa koprivica,True,2021.0,57.0,2.0,2.0,,,,,False
+Oumar Ballo,2019,78,0.9703,pre_nil,oumar ballo,False,,,,,,,,,False
+Isaiah Wong,2019,79,0.9695,pre_nil,isaiah wong,True,2023.0,55.0,2.0,4.0,2024.0,Isaiah Wong,Miami (FL),5.0,True
+RaeQuan Battle,2019,80,0.9693,pre_nil,raequan battle,False,,,,,,,,,False
+Nah'shon Hyland,2019,81,0.9693,pre_nil,bones hyland,True,2021.0,26.0,1.0,2.0,2022.0,Bones Hyland,VCU,3.0,True
+David Johnson,2019,82,0.9686,pre_nil,david johnson,True,2021.0,47.0,2.0,2.0,2022.0,David Johnson,Louisville,3.0,True
+Jaykwon Walton,2019,83,0.9682,pre_nil,jaykwon walton,False,,,,,,,,,False
+Tre Mitchell,2019,84,0.9673,pre_nil,tre mitchell,False,,,,,,,,,False
+Tray Jackson,2019,85,0.9673,pre_nil,tray jackson,False,,,,,,,,,False
+Patrick McCaffery,2019,86,0.967,pre_nil,patrick mccaffery,False,,,,,,,,,False
+Jaime Jaquez,2019,87,0.9659,pre_nil,jaime jaquez,True,2023.0,18.0,1.0,4.0,2024.0,Jaime Jaquez Jr.,UCLA,5.0,True
+Marcus Watson,2019,88,0.9658,pre_nil,marcus watson,False,,,,,,,,,False
+Terrence Shannon Jr.,2019,89,0.9652,pre_nil,terrence shannon,False,,,,,2025.0,Terrence Shannon Jr.,"Texas Tech, Illinois",6.0,False
+KyKy Tandy,2019,90,0.9652,pre_nil,kyky tandy,False,,,,,,,,,False
+Jalen Bridges,2019,91,0.9649,pre_nil,jalen bridges,False,,,,,2025.0,Jalen Bridges,"West Virginia, Baylor",6.0,False
+Akok Akok,2019,92,0.9646,pre_nil,akok akok,False,,,,,,,,,False
+Juwan Gary,2019,93,0.964,pre_nil,juwan gary,False,,,,,,,,,False
+Dajuan Harris,2019,94,0.9633,pre_nil,dajuan harris,False,,,,,,,,,False
+Chandler Lawson,2019,95,0.9613,pre_nil,chandler lawson,False,,,,,,,,,False
+Chris Ledlum,2019,96,0.9605,pre_nil,chris ledlum,False,,,,,,,,,False
+Brycen Goodine,2019,97,0.9596,pre_nil,brycen goodine,False,,,,,,,,,False
+Isaiah Ihnen,2019,98,0.9578,pre_nil,isaiah ihnen,False,,,,,,,,,False
+Khalif Battle,2019,99,0.9572,pre_nil,khalif battle,False,,,,,,,,,False
+Sahvir Wheeler,2019,100,0.957,pre_nil,sahvir wheeler,False,,,,,,,,,False
+Josh Nickelberry,2019,101,0.9566,pre_nil,josh nickelberry,False,,,,,,,,,False
+Jalen Cone,2019,102,0.9561,pre_nil,jalen cone,False,,,,,,,,,False
+Toumani Camara,2019,103,0.9557,pre_nil,toumani camara,True,2023.0,52.0,2.0,4.0,2024.0,Toumani Camara,"Georgia, Dayton",5.0,True
+Jaylen Forbes,2019,104,0.9555,pre_nil,jaylen forbes,False,,,,,,,,,False
+Jalen Gaffney,2019,105,0.9545,pre_nil,jalen gaffney,False,,,,,,,,,False
+Malcolm Dandridge,2019,106,0.9521,pre_nil,malcolm dandridge,False,,,,,,,,,False
+Tyrell Terry,2019,107,0.9509,pre_nil,tyrell terry,True,2020.0,31.0,2.0,1.0,2021.0,Tyrell Terry,Stanford,2.0,True
+Robbie Beran,2019,108,0.9496,pre_nil,robbie beran,False,,,,,,,,,False
+Dontaie Allen,2019,109,0.9492,pre_nil,dontaie allen,False,,,,,,,,,False
+Jaden Shackelford,2019,110,0.9488,pre_nil,jaden shackelford,False,,,,,,,,,False
+Cole Bajema,2019,111,0.9488,pre_nil,cole bajema,False,,,,,,,,,False
+Rylan Jones,2019,112,0.9474,pre_nil,rylan jones,False,,,,,,,,,False
+Al-Amir Dawes,2019,113,0.9474,pre_nil,alamir dawes,False,,,,,,,,,False
+Damion Baugh,2019,114,0.9444,pre_nil,damion baugh,False,,,,,2025.0,Damion Baugh,"Memphis, TCU",6.0,False
+Tyrell Jones,2019,115,0.9429,pre_nil,tyrell jones,False,,,,,,,,,False
+Jaelen House,2019,116,0.9417,pre_nil,jaelen house,False,,,,,,,,,False
+Franz Wagner,2019,117,0.9416,pre_nil,franz wagner,True,2021.0,8.0,1.0,2.0,2022.0,Franz Wagner,Michigan,3.0,True
+Dahmir Bishop,2019,118,0.941,pre_nil,dahmir bishop,False,,,,,,,,,False
+Jaylin Williams,2019,119,0.9401,pre_nil,jaylin williams,False,,,,,,,,,False
+Elias King,2019,120,0.9399,pre_nil,elias king,False,,,,,,,,,False
+Austin Crowley,2019,121,0.9397,pre_nil,austin crowley,False,,,,,,,,,False
+Avery Anderson III,2019,122,0.9396,pre_nil,avery anderson,False,,,,,,,,,False
+Jae'Lyn Withers,2019,123,0.9393,pre_nil,jaelyn withers,False,,,,,,,,,False
+Brandon Newman,2019,124,0.9393,pre_nil,brandon newman,False,,,,,,,,,False
+Chase Hunter,2019,125,0.9386,pre_nil,chase hunter,False,,,,,,,,,False
+Chris Harris Jr.,2019,126,0.9378,pre_nil,chris harris,False,,,,,,,,,False
+Christian Braun,2019,127,0.9377,pre_nil,christian braun,True,2022.0,21.0,1.0,3.0,2023.0,Christian Braun,Kansas,4.0,True
+Dereon Seabron,2019,128,0.9376,pre_nil,dereon seabron,False,,,,,2023.0,Dereon Seabron,NC State,4.0,True
+Gerald Drumgoole Jr.,2019,129,0.9376,pre_nil,gerald drumgoole,False,,,,,,,,,False
+Dylan Disu,2019,130,0.9358,pre_nil,dylan disu,False,,,,,,,,,False
+Quincy Guerrier,2019,131,0.9357,pre_nil,quincy guerrier,False,,,,,,,,,False
+Tre Williams,2019,132,0.9357,pre_nil,tre williams,False,,,,,,,,,False
+Zach Freemantle,2019,133,0.9349,pre_nil,zach freemantle,False,,,,,,,,,False
+Qudus Wahab,2019,134,0.9341,pre_nil,qudus wahab,False,,,,,,,,,False
+Issac McBride,2019,135,0.9335,pre_nil,issac mcbride,False,,,,,,,,,False
+Jalen Hill,2019,136,0.9334,pre_nil,jalen hill,False,,,,,,,,,False
+Kalib Boone,2019,137,0.9331,pre_nil,kalib boone,False,,,,,,,,,False
+Tyson Etienne,2019,138,0.9325,pre_nil,tyson etienne,False,,,,,2025.0,Tyson Etienne,Wichita State,6.0,False
+Cashius McNeilly,2019,139,0.9323,pre_nil,cashius mcneilly,False,,,,,,,,,False
+Kyle Sturdivant,2019,140,0.9317,pre_nil,kyle sturdivant,False,,,,,,,,,False
+Donta Scott,2019,141,0.9314,pre_nil,donta scott,False,,,,,,,,,False
+Tyreek Smith,2019,142,0.9313,pre_nil,tyreek smith,False,,,,,,,,,False
+Emanuel Miller,2019,143,0.9312,pre_nil,emanuel miller,False,,,,,2025.0,Emanuel Miller,"Texas A&M, TCU",6.0,False
+Ismael Massoud,2019,144,0.9307,pre_nil,ismael massoud,False,,,,,,,,,False
+Jonathan Aku,2019,145,0.9305,pre_nil,jonathan aku,False,,,,,,,,,False
+Martynas Arlauskas,2019,146,0.9301,pre_nil,martynas arlauskas,False,,,,,,,,,False
+Armaan Franklin,2019,147,0.9299,pre_nil,armaan franklin,False,,,,,,,,,False
+Diante Smith,2019,148,0.929,pre_nil,diante smith,False,,,,,,,,,False
+James Bishop,2019,149,0.9287,pre_nil,james bishop,False,,,,,,,,,False
+Luka Sakota,2019,150,0.9277,pre_nil,luka sakota,False,,,,,,,,,False
+Cade Cunningham,2020,1,0.9999,pre_nil,cade cunningham,True,2021.0,1.0,1.0,1.0,2022.0,Cade Cunningham,Oklahoma State,2.0,True
+Jalen Green,2020,2,0.9997,pre_nil,jalen green,True,2021.0,2.0,1.0,1.0,2022.0,Jalen Green,,2.0,True
+Evan Mobley,2020,3,0.9992,pre_nil,evan mobley,True,2021.0,3.0,1.0,1.0,2022.0,Evan Mobley,USC,2.0,True
+Jonathan Kuminga,2020,4,0.999,pre_nil,jonathan kuminga,True,2021.0,7.0,1.0,1.0,2022.0,Jonathan Kuminga,,2.0,True
+Brandon Boston Jr.,2020,5,0.9984,pre_nil,brandon boston,True,2021.0,51.0,2.0,1.0,2022.0,Brandon Boston Jr.,Kentucky,2.0,True
+Ziaire Williams,2020,6,0.9983,pre_nil,ziaire williams,True,2021.0,10.0,1.0,1.0,2022.0,Ziaire Williams,Stanford,2.0,True
+Scottie Barnes,2020,7,0.9979,pre_nil,scottie barnes,True,2021.0,4.0,1.0,1.0,2022.0,Scottie Barnes,Florida State,2.0,True
+Terrence Clarke,2020,8,0.9971,pre_nil,terrence clarke,False,,,,,,,,,False
+Moussa Cisse,2020,9,0.9968,pre_nil,moussa cisse,False,,,,,2026.0,Moussa Cisse,"Oklahoma State, Ole Miss, Memphis",6.0,False
+Greg Brown III,2020,10,0.9968,pre_nil,greg brown,True,2021.0,43.0,2.0,1.0,2022.0,Greg Brown III,Texas,2.0,True
+Jalen Suggs,2020,11,0.9967,pre_nil,jalen suggs,True,2021.0,5.0,1.0,1.0,2022.0,Jalen Suggs,Gonzaga,2.0,True
+Josh Christopher,2020,12,0.9967,pre_nil,josh christopher,True,2021.0,24.0,1.0,1.0,2022.0,Josh Christopher,Arizona State,2.0,True
+Jalen Johnson,2020,13,0.9961,pre_nil,jalen johnson,True,2021.0,20.0,1.0,1.0,2022.0,Jalen Johnson,Duke,2.0,True
+Caleb Love,2020,14,0.9955,pre_nil,caleb love,False,,,,,2026.0,Caleb Love,"UNC, Arizona",6.0,False
+Day'Ron Sharpe,2020,15,0.9946,pre_nil,dayron sharpe,True,2021.0,29.0,1.0,1.0,2022.0,Day'Ron Sharpe,UNC,2.0,True
+Jaden Springer,2020,16,0.9946,pre_nil,jaden springer,True,2021.0,28.0,1.0,1.0,2022.0,Jaden Springer,Tennessee,2.0,True
+Daishen Nix,2020,17,0.9944,pre_nil,daishen nix,False,,,,,2022.0,Daishen Nix,,2.0,True
+Makur Maker,2020,18,0.9939,pre_nil,makur maker,False,,,,,,,,,False
+Keon Johnson,2020,19,0.9932,pre_nil,keon johnson,True,2021.0,21.0,1.0,1.0,2022.0,Keon Johnson,Tennessee,2.0,True
+Isaiah Todd,2020,20,0.9924,pre_nil,isaiah todd,True,2021.0,31.0,2.0,1.0,2022.0,Isaiah Todd,,2.0,True
+Bryce Thompson,2020,21,0.9923,pre_nil,bryce thompson,False,,,,,,,,,False
+Walker Kessler,2020,22,0.9922,pre_nil,walker kessler,True,2022.0,22.0,1.0,2.0,2023.0,Walker Kessler,"UNC, Auburn",3.0,True
+Jeremy Roach,2020,23,0.9921,pre_nil,jeremy roach,False,,,,,,,,,False
+Sharife Cooper,2020,24,0.992,pre_nil,sharife cooper,True,2021.0,48.0,2.0,1.0,2022.0,Sharife Cooper,Auburn,2.0,True
+Cameron Thomas,2020,25,0.9912,pre_nil,cam thomas,True,2021.0,27.0,1.0,1.0,2022.0,Cam Thomas,LSU,2.0,True
+DJ Steward,2020,26,0.9911,pre_nil,dj steward,False,,,,,,,,,False
+Khristian Lander,2020,27,0.991,pre_nil,khristian lander,False,,,,,,,,,False
+Mark Williams,2020,28,0.9909,pre_nil,mark williams,True,2022.0,15.0,1.0,2.0,2023.0,Mark Williams,Duke,3.0,True
+Marcus Bagley,2020,29,0.9891,pre_nil,marcus bagley,False,,,,,2025.0,Marcus Bagley,Arizona State,5.0,True
+Isaiah Jackson,2020,30,0.9889,pre_nil,isaiah jackson,True,2021.0,22.0,1.0,1.0,2022.0,Isaiah Jackson,Kentucky,2.0,True
+Josh Hall,2020,31,0.9888,pre_nil,josh hall,False,,,,,2021.0,Josh Hall,,1.0,True
+Devin Askew,2020,32,0.9886,pre_nil,devin askew,False,,,,,,,,,False
+Adam Miller,2020,33,0.9884,pre_nil,adam miller,False,,,,,,,,,False
+Nimari Burnett,2020,34,0.9881,pre_nil,nimari burnett,False,,,,,,,,,False
+Earl Timberlake,2020,35,0.9878,pre_nil,earl timberlake,False,,,,,,,,,False
+Franck Kepnang,2020,36,0.9875,pre_nil,franck kepnang,False,,,,,,,,,False
+Dawson Garcia,2020,37,0.9856,pre_nil,dawson garcia,False,,,,,,,,,False
+Jabri Abdur-Rahim,2020,38,0.9854,pre_nil,jabri abdurrahim,False,,,,,,,,,False
+Lance Ware,2020,39,0.9851,pre_nil,lance ware,False,,,,,,,,,False
+Matthew Murrell,2020,40,0.985,pre_nil,matthew murrell,False,,,,,,,,,False
+Mady Sissoko,2020,41,0.9847,pre_nil,mady sissoko,False,,,,,,,,,False
+Jaemyn Brakefield,2020,42,0.9845,pre_nil,jaemyn brakefield,False,,,,,,,,,False
+Hunter Dickinson,2020,43,0.9842,pre_nil,hunter dickinson,False,,,,,2026.0,Hunter Dickinson,"Michigan, Kansas",6.0,False
+Trey Patterson,2020,44,0.984,pre_nil,trey patterson,False,,,,,,,,,False
+Micah Peavy,2020,45,0.9834,pre_nil,micah peavy,False,,,,,2026.0,Micah Peavy,"Texas Tech, TCU, Georgetown",6.0,False
+Moses Moody,2020,46,0.9832,pre_nil,moses moody,True,2021.0,14.0,1.0,1.0,2022.0,Moses Moody,Arkansas,2.0,True
+Andre Curbelo,2020,47,0.983,pre_nil,andre curbelo,False,,,,,,,,,False
+Samson Ruzhentsev,2020,48,0.9816,pre_nil,samson ruzhentsev,False,,,,,,,,,False
+Mac Etienne,2020,49,0.9814,pre_nil,mac etienne,False,,,,,,,,,False
+R.J. Davis,2020,50,0.9813,pre_nil,rj davis,False,,,,,,,,,False
+Clifford Omoruyi,2020,51,0.9813,pre_nil,clifford omoruyi,False,,,,,,,,,False
+Dalen Terry,2020,52,0.9811,pre_nil,dalen terry,True,2022.0,18.0,1.0,2.0,2023.0,Dalen Terry,Arizona,3.0,True
+Andre Jackson,2020,53,0.9809,pre_nil,andre jackson,True,2023.0,36.0,2.0,3.0,2024.0,Andre Jackson Jr.,UConn,4.0,True
+JT Thor,2020,54,0.9808,pre_nil,jt thor,True,2021.0,37.0,2.0,1.0,2022.0,JT Thor,Auburn,2.0,True
+Henry Coleman,2020,55,0.9808,pre_nil,henry coleman,False,,,,,,,,,False
+MarJon Beauchamp,2020,56,0.9802,pre_nil,marjon beauchamp,True,2022.0,24.0,1.0,2.0,2023.0,MarJon Beauchamp,Yakima Valley Community College,3.0,True
+Alex Fudge,2020,57,0.98,pre_nil,alex fudge,False,,,,,2024.0,Alex Fudge,"LSU, Florida",4.0,True
+Karim Mane,2020,58,0.9798,pre_nil,karim mane,False,,,,,2021.0,Karim Mané,Vanier College,1.0,True
+PJ Hall,2020,59,0.9794,pre_nil,pj hall,False,,,,,2025.0,PJ Hall,Clemson,5.0,True
+Dwon Odom,2020,60,0.9793,pre_nil,dwon odom,False,,,,,,,,,False
+Kenyon Martin,2020,61,0.9784,pre_nil,kj martin,True,2020.0,52.0,2.0,0.0,2021.0,KJ Martin,,1.0,True
+Josh Primo,2020,62,0.9783,pre_nil,joshua primo,True,2021.0,12.0,1.0,1.0,2022.0,Joshua Primo,Alabama,2.0,True
+KK Robinson,2020,63,0.9781,pre_nil,kk robinson,False,,,,,,,,,False
+Deivon Smith,2020,64,0.9776,pre_nil,deivon smith,False,,,,,,,,,False
+Alex Tchikou,2020,65,0.9771,pre_nil,alex tchikou,False,,,,,,,,,False
+Azuolas Tubelis,2020,66,0.9771,pre_nil,azuolas tubelis,False,,,,,,,,,False
+Jaxson Robinson,2020,67,0.977,pre_nil,jaxson robinson,False,,,,,,,,,False
+Kai Sotto,2020,68,0.9769,pre_nil,kai sotto,False,,,,,,,,,False
+Puff Johnson,2020,69,0.9764,pre_nil,puff johnson,False,,,,,,,,,False
+Reece Beekman,2020,70,0.9762,pre_nil,reece beekman,False,,,,,2025.0,Reece Beekman,Virginia,5.0,True
+Cam'Ron Fletcher,2020,71,0.976,pre_nil,camron fletcher,False,,,,,,,,,False
+Julian Strawther,2020,72,0.9756,pre_nil,julian strawther,True,2023.0,29.0,1.0,3.0,2024.0,Julian Strawther,Gonzaga,4.0,True
+Cam Hayes,2020,73,0.9732,pre_nil,cam hayes,False,,,,,,,,,False
+Dominick Harris,2020,74,0.9722,pre_nil,dominick harris,False,,,,,,,,,False
+Mwani Wilkinson,2020,75,0.9716,pre_nil,mwani wilkinson,False,,,,,,,,,False
+Jordan Nesbitt,2020,76,0.9713,pre_nil,jordan nesbitt,False,,,,,,,,,False
+Rati Andronikashvili,2020,77,0.9711,pre_nil,rati andronikashvili,False,,,,,,,,,False
+Xavier Foster,2020,78,0.971,pre_nil,xavier foster,False,,,,,,,,,False
+Carter Whitt,2020,79,0.971,pre_nil,carter whitt,False,,,,,,,,,False
+Jalen Terry,2020,80,0.9708,pre_nil,jalen terry,False,,,,,,,,,False
+A.J. Hoggard,2020,81,0.9704,pre_nil,aj hoggard,False,,,,,,,,,False
+Hassan Diarra,2020,82,0.9703,pre_nil,hassan diarra,False,,,,,,,,,False
+Corey Walker,2020,83,0.9702,pre_nil,corey walker,False,,,,,,,,,False
+Isaiah Cottrell,2020,84,0.9701,pre_nil,isaiah cottrell,False,,,,,,,,,False
+Adama Sanogo,2020,85,0.9696,pre_nil,adama sanogo,False,,,,,2024.0,Adama Sanogo,UConn,4.0,True
+Ben Gregg,2020,86,0.9693,pre_nil,ben gregg,False,,,,,,,,,False
+Tramon Mark,2020,87,0.9693,pre_nil,tramon mark,False,,,,,,,,,False
+Jaylin Williams,2020,88,0.9691,pre_nil,jaylin williams,True,2022.0,34.0,2.0,2.0,2023.0,Jaylin Williams,Arkansas,3.0,True
+Jaden Ivey,2020,89,0.9679,pre_nil,jaden ivey,True,2022.0,5.0,1.0,2.0,2023.0,Jaden Ivey,Purdue,3.0,True
+Kadary Richmond,2020,90,0.9673,pre_nil,kadary richmond,False,,,,,2026.0,Kadary Richmond,"Syracuse, Seton Hall, St. John's",6.0,False
+Dain Dainja,2020,91,0.9672,pre_nil,dain dainja,False,,,,,,,,,False
+Caleb Murphy,2020,92,0.9671,pre_nil,caleb murphy,False,,,,,,,,,False
+Keon Edwards,2020,93,0.9666,pre_nil,keon edwards,False,,,,,,,,,False
+Kerr Kriisa,2020,94,0.9665,pre_nil,kerr kriisa,False,,,,,,,,,False
+Matt Cross,2020,95,0.9658,pre_nil,matt cross,False,,,,,,,,,False
+Zeb Jackson,2020,96,0.9651,pre_nil,zeb jackson,False,,,,,,,,,False
+K.D. Johnson,2020,97,0.9646,pre_nil,kd johnson,False,,,,,,,,,False
+Joe Bamisile,2020,98,0.964,pre_nil,joe bamisile,False,,,,,,,,,False
+John Hugley IV,2020,99,0.9637,pre_nil,john hugley,False,,,,,,,,,False
+LJ Cryer,2020,100,0.9635,pre_nil,lj cryer,False,,,,,2026.0,LJ Cryer,"Baylor, Houston",6.0,False
+Terrance Williams II,2020,101,0.9632,pre_nil,terrance williams,False,,,,,,,,,False
+Eric Gaines,2020,102,0.9622,pre_nil,eric gaines,False,,,,,,,,,False
+Ethan Morton,2020,103,0.9617,pre_nil,ethan morton,False,,,,,,,,,False
+Rondel Walker,2020,104,0.9617,pre_nil,rondel walker,False,,,,,,,,,False
+Jordan Geronimo,2020,105,0.9611,pre_nil,jordan geronimo,False,,,,,,,,,False
+Justin Lewis,2020,106,0.9607,pre_nil,justin lewis,False,,,,,,,,,False
+Ben Carlson,2020,107,0.9602,pre_nil,ben carlson,False,,,,,,,,,False
+Olivier-Maxence Prosper,2020,108,0.9582,pre_nil,oliviermaxence prosper,True,2023.0,24.0,1.0,3.0,2024.0,Olivier-Maxence Prosper,"Clemson, Marquette",4.0,True
+Jamari Sibley,2020,109,0.9563,pre_nil,jamari sibley,False,,,,,,,,,False
+Lynn Kidd,2020,110,0.9559,pre_nil,lynn kidd,False,,,,,,,,,False
+Pavlo Dziuba,2020,111,0.9552,pre_nil,pavlo dziuba,False,,,,,,,,,False
+Demarr Langford,2020,112,0.9549,pre_nil,demarr langford,False,,,,,,,,,False
+C.J. Wilcher,2020,113,0.9541,pre_nil,cj wilcher,False,,,,,,,,,False
+Jabe Mullins,2020,114,0.9538,pre_nil,jabe mullins,False,,,,,,,,,False
+Darius Maddox,2020,115,0.9534,pre_nil,darius maddox,False,,,,,,,,,False
+Daniel Batcho,2020,116,0.953,pre_nil,daniel batcho,False,,,,,,,,,False
+Dre Davis,2020,117,0.9526,pre_nil,dre davis,False,,,,,,,,,False
+Reese Dixon-Waters,2020,118,0.9522,pre_nil,reese dixonwaters,False,,,,,,,,,False
+Nique Clifford,2020,119,0.952,pre_nil,nique clifford,False,,,,,2026.0,Nique Clifford,"Colorado, Colorado State",6.0,False
+Ian Martinez,2020,120,0.9494,pre_nil,ian martinez,False,,,,,,,,,False
+Jaylen Clark,2020,121,0.9459,pre_nil,jaylen clark,True,2023.0,53.0,2.0,3.0,2025.0,Jaylen Clark,UCLA,5.0,True
+James Graham,2020,122,0.9444,pre_nil,james graham,False,,,,,,,,,False
+William Jeffress,2020,123,0.9442,pre_nil,william jeffress,False,,,,,,,,,False
+Davonte Davis,2020,124,0.9439,pre_nil,davonte davis,False,,,,,,,,,False
+Andrej Jakimovski,2020,125,0.9438,pre_nil,andrej jakimovski,False,,,,,,,,,False
+Nijel Pack,2020,126,0.9437,pre_nil,nijel pack,False,,,,,,,,,False
+Chibuzo Agbo,2020,127,0.9434,pre_nil,chibuzo agbo,False,,,,,,,,,False
+JJ Traynor,2020,128,0.9431,pre_nil,jj traynor,False,,,,,,,,,False
+Kerwin Walton,2020,129,0.9427,pre_nil,kerwin walton,False,,,,,,,,,False
+Ryan Kalkbrenner,2020,130,0.9425,pre_nil,ryan kalkbrenner,False,,,,,2026.0,Ryan Kalkbrenner,Creighton,6.0,False
+Maxwell Lewis,2020,131,0.942,pre_nil,maxwell lewis,True,2023.0,40.0,2.0,3.0,2024.0,Maxwell Lewis,Pepperdine,4.0,True
+Jarrett Hensley,2020,132,0.9418,pre_nil,jarrett hensley,False,,,,,,,,,False
+Meechie Johnson,2020,133,0.9411,pre_nil,meechie johnson,False,,,,,,,,,False
+Osasere Ighodaro,2020,134,0.9406,pre_nil,oso ighodaro,True,2024.0,40.0,2.0,4.0,2025.0,Oso Ighodaro,Marquette,5.0,True
+Keon Ambrose-Hylton,2020,135,0.94,pre_nil,keon ambrosehylton,False,,,,,,,,,False
+Bennedict Mathurin,2020,136,0.9396,pre_nil,bennedict mathurin,True,2022.0,6.0,1.0,2.0,2023.0,Bennedict Mathurin,Arizona,3.0,True
+Monty Bowser,2020,137,0.9394,pre_nil,monty bowser,False,,,,,,,,,False
+Tari Eason,2020,138,0.9375,pre_nil,tari eason,True,2022.0,17.0,1.0,2.0,2023.0,Tari Eason,"Cincinnati, LSU",3.0,True
+Jamal Mashburn Jr.,2020,139,0.9374,pre_nil,jamal mashburn,False,,,,,,,,,False
+Shakeel Moore,2020,140,0.9374,pre_nil,shakeel moore,False,,,,,,,,,False
+Colby Jones,2020,141,0.9369,pre_nil,colby jones,True,2023.0,34.0,2.0,3.0,2024.0,Colby Jones,Xavier,4.0,True
+Max Murrell,2020,142,0.9365,pre_nil,max murrell,False,,,,,,,,,False
+Eugene Brown III,2020,143,0.9359,pre_nil,eugene brown,False,,,,,,,,,False
+David Jones,2020,144,0.9347,pre_nil,david jones,False,,,,,,,,,False
+Woody Newton,2020,145,0.9327,pre_nil,woody newton,False,,,,,,,,,False
+Niels Lane,2020,146,0.9324,pre_nil,niels lane,False,,,,,,,,,False
+Chris Moore,2020,147,0.9318,pre_nil,chris moore,False,,,,,,,,,False
+Josh Taylor,2020,148,0.9309,pre_nil,josh taylor,False,,,,,,,,,False
+Ty Berry,2020,149,0.9306,pre_nil,ty berry,False,,,,,,,,,False
+Carlos Rosario,2020,150,0.9305,pre_nil,carlos rosario,False,,,,,,,,,False

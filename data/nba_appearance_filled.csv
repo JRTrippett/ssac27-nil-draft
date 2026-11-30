@@ -83,7 +83,7 @@ Dane Goodwin,2018.0,100.0,0.9607000000000001,Goodwin,https://www.basketball-refe
 Carte'Are Gordon,2018.0,73.0,0.9731000000000001,Gordon,https://www.basketball-reference.com/players/g/,2023.0,,N,,,,filled by Claude
 Jacobi Gordon,2018.0,146.0,0.9333,Gordon,https://www.basketball-reference.com/players/g/,2023.0,,N,,,,filled by Claude
 Jackson Grant,2021.0,78.0,0.9707000000000001,Grant,https://www.basketball-reference.com/players/g/,2026.0,CHECK college/birth year,N,,,,filled by Claude
-AJ Green,2018.0,81.0,0.9693,Green,https://www.basketball-reference.com/players/g/,2023.0,CHECK college/birth year,N,,,,filled by Claude
+AJ Green,2018.0,81.0,0.9693,Green,https://www.basketball-reference.com/players/g/,2023.0,CHECK college/birth year,Y,2023.0,https://www.basketball-reference.com/players/g/,"Corrected 2026-11-08: B-Ref index lists A.J. Green, b. 1999-09-27, Univ. of Northern Iowa, 2023-2026; matches recruit (Cedar Falls HS, Northern Iowa). Was N.",corrected by Jonathan + Claude
 Zion Griffin,2018.0,121.0,0.9423,Griffin,https://www.basketball-reference.com/players/g/,2023.0,,N,,,,filled by Claude
 Ashton Hagans,2018.0,12.000000000000002,0.9958,Hagans,https://www.basketball-reference.com/players/h/,2023.0,,Y,2021.0,https://www.basketball-reference.com/players/h/haganas01.html,,filled by Claude
 Bryce Hamilton,2018.0,147.0,0.9324000000000001,Hamilton,https://www.basketball-reference.com/players/h/,2023.0,,N,,,,filled by Claude
